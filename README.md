@@ -1,5 +1,11 @@
 # 🎯 SensSync
 
+## ⬇️ Baixar o aplicativo
+
+**Clique aqui para baixar:** https://github.com/Jalinrhabeybr/senssync/archive/refs/heads/main.zip
+
+Depois é só descompactar e abrir o arquivo `index.html` no navegador.
+
 **🌍 [Português](#-português) | [English](#-english)**
 
 ---
