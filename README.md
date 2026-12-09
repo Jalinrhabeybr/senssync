@@ -9,7 +9,12 @@ O **SensSync** converte a sensibilidade do mouse entre jogos mantendo a mesma di
 
 **100% gratuito. 100% offline. 100% externo e seguro.**
 
-> Para usar o aplicativo, baixe o arquivo `index.html` deste repositório e abra no navegador — não precisa instalar nada, não precisa de internet.
+[![100% offline](https://img.shields.io/badge/100%25%20offline-sem%20internet-brightgreen)](https://muse.ai/s/senssync-xfxl6xta6cxrxf4f/gYI8WqAhdl86hwCLXTndowkaGxjtKAZm7MB-kDChB8o)
+[![100% externo](https://img.shields.io/badge/100%25%20externo-seguro%20p%2F%20VAC%2C%20Vanguard%2C%20EAC%2C%20BattlEye%20e%20Ricochet-blue)](https://muse.ai/s/senssync-xfxl6xta6cxrxf4f/gYI8WqAhdl86hwCLXTndowkaGxjtKAZm7MB-kDChB8o)
+
+🌐 **Use online agora:** https://muse.ai/s/senssync-xfxl6xta6cxrxf4f/gYI8WqAhdl86hwCLXTndowkaGxjtKAZm7MB-kDChB8o
+
+> Para usar o aplicativo direto do GitHub, baixe o arquivo `index.html` deste repositório e abra no navegador — não precisa instalar nada, não precisa de internet.
 
 ---
 
