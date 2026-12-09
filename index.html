@@ -179,6 +179,12 @@
   .gitem .gm{font-size:12px;color:var(--mut);font-family:var(--mono);margin-top:3px}
   .gitem .ga{font-size:11px;color:var(--mut2);margin-top:5px}
   .gitem .ga b{color:var(--acc)}
+  .gitem .gnote{display:block;margin-top:7px;font-size:11.5px;line-height:1.45;border-radius:8px;padding:7px 9px;font-family:var(--sans)}
+  .gitem .gnote.mmorpg{background:var(--amber-bg);border:1px solid rgba(251,191,36,.35);color:#fef3c7}
+  .gitem .gnote.moba{background:var(--purple-bg);border:1px solid rgba(192,132,252,.35);color:#f3e8ff}
+  .arow .anote{display:block;font-size:11.5px;line-height:1.4;margin-top:4px;font-weight:500}
+  .arow .anote.mmorpg{color:var(--amber)}
+  .arow .anote.moba{color:var(--purple)}
   /* catálogo recolhível: sanfona por categoria, mesmo padrão da aba Pros */
   .cat-acc{border:1px solid var(--line);border-radius:12px;background:var(--card2);margin-bottom:8px;overflow:hidden}
   .cat-acc:last-child{margin-bottom:0}
@@ -744,6 +750,8 @@ var RAW = [
 ["pointblank","Point Blank","fps",0.022,2,"fp",false,0.50,"Configurações → Mouse → Sensibilidade",true],
 ["combatarms","Combat Arms","fps",0.0015,0,"fp",false,15,"Options → Controls → Mouse Sensitivity (escala 0–100)",true],
 ["tacticalops","Tactical Ops","fps",0.022,2,"fp",false,1.00,"Options → Input → Mouse Sensitivity",true],
+["enlisted","Enlisted","fps",0.0175,2,"fp",true,1.00,"Settings → Controls → Mouse Sensitivity",false],
+["combatmaster","Combat Master","fps",0.022,2,"fp",true,1.00,"Settings → Controls → Mouse Sensitivity",false],
 /* ---- Hero Shooters ---- */
 ["deadlock","Deadlock","hero",0.022,2,"tp",false,1.25,"Settings → Mouse → Sensitivity (engine Source 2, câmera em 3ª pessoa)",false],
 ["marvelrivals","Marvel Rivals","hero",0.0175,2,"tp",true,2.50,"Configurações → Teclado → Combate → Sensibilidade horizontal do mouse",false],
@@ -772,6 +780,7 @@ var RAW = [
 ["h1z1","H1Z1 / Z1 Battle Royale","br",0.11,2,"mix",true,0.25,"Options → Controls → Mouse Sensitivity",true],
 ["ringofelysium","Ring of Elysium","br",0.022,2,"mix",true,1.00,"Settings → Controls → Mouse Sensitivity",true],
 ["robrun","ROB RUN","br",0.1031,2,"tp",false,0.41,"Esc → Settings → Controls → General Sensitivity (geral recomendada 0,35–0,47 · ADS 0,18–0,22 · sem slider de FOV — estimativa em 3ª pessoa, testar no jogo)",true],
+["bloodstrike","Blood Strike","br",0.005555,1,"fp",true,5.0,"Configurações → Sensibilidade → Sensibilidade da câmera/mira",true],
 /* ---- 3ª Pessoa, Ação & Sobrevivência ---- */
 ["gtav","GTA V / FiveM","tp",0.0011,0,"mix",true,50,"Configurações → Teclado/Mouse → Sensibilidade do mouse em 1ª e 3ª pessoa (sliders separados, escala 0–100)",true],
 ["rust","Rust","tp",0.1125,2,"fp",true,0.60,"Options → Controls → Mouse Sensitivity (console: input.sensitivity)",false],
@@ -781,6 +790,20 @@ var RAW = [
 ["wildlands","Ghost Recon Wildlands","tp",0.0011,0,"tp",true,50,"Options → Controls → Mouse Sensitivity (escala 0–100)",true],
 ["battlefront2","Star Wars Battlefront II","tp",0.0013,0,"mix",true,40,"Options → Controls → Soldier Mouse Sensitivity (escala 0–100)",true],
 ["helldivers2","Helldivers 2","tp",0.0022,1,"tp",true,15.0,"Opções → Mouse e Teclado → Sensibilidade do mouse",true],
+["wow","World of Warcraft","tp",0.0011,0,"tp",false,50,"Opções → Controles → Sensibilidade da câmera/mouse — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["ffxiv","Final Fantasy XIV","tp",0.0011,0,"tp",false,50,"Configurações do Sistema → Mouse → Sensibilidade da câmera — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["gw2","Guild Wars 2","tp",0.0011,0,"tp",false,50,"Opções → Geral → Sensibilidade da câmera/mouse — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["lostark","Lost Ark","tp",0.0011,0,"tp",false,50,"Configurações → Jogabilidade → Sensibilidade da câmera/mouse — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["newworld","New World","tp",0.0011,0,"tp",false,50,"Configurações → Controles → Sensibilidade da câmera/mouse — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["bdo","Black Desert Online","tp",0.0011,0,"tp",false,50,"Configurações → Jogo → Sensibilidade da câmera/mouse — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["eso","The Elder Scrolls Online","tp",0.0011,0,"tp",false,50,"Configurações → Câmera → Sensibilidade do mouse — MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",true,"mmorpg"],
+["warframe","Warframe","tp",0.014,2,"tp",true,1.00,"Configurações → Controles → Mouse → Sensibilidade do olhar/mira (3ª pessoa — estimativa, testar no jogo)",true],
+["rdr2","Red Dead Redemption 2","tp",0.0011,0,"mix",true,10,"Configurações → Teclado/Mouse → Sensibilidade do mouse — sliders de 21 posições e suavização forçada, conversão aproximada, teste no jogo",true],
+["cyberpunk2077","Cyberpunk 2077","tp",0.01,2,"fp",true,1.00,"Configurações → Controles → Mouse → Sensibilidade do mouse (1ª pessoa)",false],
+["dbd","Dead by Daylight","tp",0.005555,1,"tp",false,5.0,"Configurações → Controles → Sensibilidade do mouse (3ª pessoa — estimativa, testar no jogo)",true],
+["seaofthieves","Sea of Thieves","tp",0.005555,1,"fp",true,5.0,"Configurações → Jogabilidade → Sensibilidade do mouse",false],
+["ark","ARK: Survival Evolved","tp",0.022,2,"mix",true,1.00,"Settings → Controls → Mouse Sensitivity / Look Sensitivity (estimativa, testar no jogo)",true],
+["aion2","Aion 2","tp",0.0011,0,"tp",false,50,"Configurações → Controles → Sensibilidade da câmera/mouse — MMORPG, o mouse controla a câmera, conversão aproximada, teste no jogo",true,"mmorpg"],
 /* ---- Arena, Guerra & Aim Trainers ---- */
 ["quakechampions","Quake Champions","arena",0.022,3,"fp",true,1.50,"Settings → Controls → Mouse Sensitivity",false],
 ["quakelive","Quake Live","arena",0.022,3,"fp",true,1.50,"Settings → Input → Mouse Sensitivity (console: sensitivity)",false],
@@ -802,15 +825,19 @@ var RAW = [
 ["aimlab","Aim Lab","arena",0.022,3,"fp",true,1.00,"Settings → Controls → Sensitivity — perfil CS2/Source (troque o perfil p/ Valorant, Overwatch ou Quake conforme o jogo de destino)",false],
 ["kovaak","KovaaK's","arena",0.022,3,"fp",true,1.00,"Settings → Mouse → Sensitivity Scale: Quake/Source (há escalas Valorant e Overwatch no mesmo menu)",false],
 ["aimtrainer3d","3D Aim Trainer","arena",0.022,3,"fp",true,1.00,"Settings → Sensitivity — perfil genérico de FPS (escala Source)",true],
+["warthunder","War Thunder","arena",0.0011,0,"mix",false,50,"Configurações → Controles → Sensibilidade do mouse — sliders separados Arcade/Realista/Sniper, conversão aproximada, teste no jogo",true],
+["ultrakill","Ultrakill","arena",0.022,2,"fp",true,1.00,"Settings → Controls → Mouse Sensitivity",false],
 /* ---- 2ª Pessoa / Visão Livre / Cursor / Outros ---- */
 ["rocketleague","Rocket League","other",0.022,2,"other",false,1.50,"Configurações → Controles → Sensibilidade de direção e aérea (câmera de veículo — referência assistida)",true],
 ["battlerite","Battlerite Arena","other",0.022,2,"other",false,1.00,"Options → Controls → Mouse Sensitivity (visão superior, mira de cursor — referência assistida)",true],
+["dota2","Dota 2","other",0.022,2,"other",false,1.00,"Configurações → Controles → Sensibilidade da câmera/cursor — MOBA — o mouse controla o cursor/câmera, não a mira em primeira pessoa. Conversão aproximada, para referência.",true,"moba"],
+["lol","League of Legends","other",0.022,2,"other",false,1.00,"Configurações → Jogo → Velocidade do mouse/câmera — MOBA — o mouse controla o cursor/câmera, não a mira em primeira pessoa. Conversão aproximada, para referência.",true,"moba"],
 ["moba","Jogos Isométricos / MOBA / RTS (LoL, Dota 2)","other",0.022,2,"other",false,1.00,"No jogo: velocidade do cursor/câmera; no Windows: velocidade do ponteiro — referência de DPI/cursor, sem giro 360°",true],
 ["osu","Osu! / Aim Trainers 2D","other",0.022,2,"other",false,1.00,"Osu!: Options → Input → Mouse sensitivity (multiplicador) — referência de cursor 2D, sem giro 360°",true]
 ];
 var GAMES = {};
 RAW.forEach(function(r){
-  GAMES[r[0]] = {id:r[0], name:r[1], cat:r[2], yaw:r[3], dec:r[4], persp:r[5], fov:r[6], def:r[7], menu:r[8], est:r[9]};
+  GAMES[r[0]] = {id:r[0], name:r[1], cat:r[2], yaw:r[3], dec:r[4], persp:r[5], fov:r[6], def:r[7], menu:r[8], est:r[9], noteType:r[10]||null};
 });
 var GAME_LIST = RAW.map(function(r){ return GAMES[r[0]]; });
 
@@ -888,6 +915,8 @@ catalog_h:"Catálogo completo de jogos", cat_search_ph:"Buscar no catálogo…",
 count_tpl:"{a} de {b} jogos", cat_games:"{n} jogos",
 catalog_hint:"Clique no <b>+</b> de uma categoria para ver os jogos dela. Toque em um jogo para enviá-lo ao <b>destino</b> · toque com a tecla <b>Alt</b> pressionada para enviá-lo à <b>origem</b>. Valores de yaw seguem as escalas conhecidas de cada engine; jogos marcados com ≈ usam escala estimada pela comunidade e pedem confirmação no ajuste fino.",
 meta_fov:"FOV ajustável",
+mmorpg_note:"MMORPG — o mouse controla a câmera, não a mira. Conversão aproximada, teste no jogo.",
+moba_note:"MOBA — o mouse controla o cursor/câmera, não a mira em primeira pessoa. Conversão aproximada, para referência.",
 gitem_action:"Clique: destino · <b>Alt+clique:</b> origem",
 catalog_none:"Nenhum jogo encontrado para essa busca/filtro.",
 info1_h:"Seguro contra anti-cheats",
@@ -917,7 +946,7 @@ rev_result_k:"Sensibilidade nesse jogo",
 rev_cm_now:"Sua volta completa atual nesse jogo",
 rev_use:"Enviar ao conversor",
 all_h:"Sua sensibilidade em todos os jogos",
-all_desc:"Convertida de {game} ({sens}) a {dpi} DPI — a mesma volta completa de {cm} cm nos 75 jogos.",
+all_desc:"Convertida de {game} ({sens}) a {dpi} DPI — a mesma volta completa de {cm} cm nos 96 jogos.",
 all_copy_aria:"Copiar sensibilidade de {game}",
 pros_h:"Sensibilidades de jogadores profissionais",
 pros_desc:"Configurações divulgadas publicamente por jogadores profissionais e streamers conhecidos de CS2, Valorant, Apex Legends, Overwatch 2, Marvel Rivals, Fortnite, Rainbow Six Siege, Call of Duty, Deadlock, Rust e outros jogos. Toque no + de um jogo para abrir a lista dele e em \"Usar e converter\" para carregar a DPI e a sensibilidade do jogador no conversor.",
@@ -1018,6 +1047,8 @@ catalog_h:"Full game catalog", cat_search_ph:"Search the catalog…",
 count_tpl:"{a} of {b} games", cat_games:"{n} games",
 catalog_hint:"Click the <b>+</b> of a category to see its games. Tap a game to send it to the <b>target</b> · tap with the <b>Alt</b> key held to send it to the <b>source</b>. Yaw values follow each engine's known scales; games marked ≈ use community-estimated scales and need confirmation in fine-tuning.",
 meta_fov:"Adjustable FOV",
+mmorpg_note:"MMORPG — the mouse controls the camera, not the aim. Approximate conversion, test in game.",
+moba_note:"MOBA — the mouse controls the cursor/camera, not first-person aim. Approximate conversion, for reference only.",
 gitem_action:"Click: target · <b>Alt+click:</b> source",
 catalog_none:"No game found for this search/filter.",
 info1_h:"Safe against anti-cheats",
@@ -1047,7 +1078,7 @@ rev_result_k:"Sensitivity in this game",
 rev_cm_now:"Your current full turn in this game",
 rev_use:"Send to converter",
 all_h:"Your sensitivity in every game",
-all_desc:"Converted from {game} ({sens}) at {dpi} DPI — the same {cm} cm full turn in all 75 games.",
+all_desc:"Converted from {game} ({sens}) at {dpi} DPI — the same {cm} cm full turn in all 96 games.",
 all_copy_aria:"Copy sensitivity for {game}",
 pros_h:"Pro player sensitivities",
 pros_desc:"Settings publicly shared by professional players and well-known streamers from CS2, Valorant, Apex Legends, Overwatch 2, Marvel Rivals, Fortnite, Rainbow Six Siege, Call of Duty, Deadlock, Rust and other games. Tap the + of a game to open its list and tap \"Use & convert\" to load the player's DPI and sensitivity into the converter.",
@@ -1168,7 +1199,7 @@ rev_result_k:"Sensibilidad en ese juego",
 rev_cm_now:"Tu giro completo actual en ese juego",
 rev_use:"Enviar al convertidor",
 all_h:"Tu sensibilidad en todos los juegos",
-all_desc:"Convertida desde {game} ({sens}) a {dpi} DPI — el mismo giro completo de {cm} cm en los 75 juegos.",
+all_desc:"Convertida desde {game} ({sens}) a {dpi} DPI — el mismo giro completo de {cm} cm en los 96 juegos.",
 all_copy_aria:"Copiar sensibilidad de {game}",
 pros_h:"Sensibilidades de jugadores profesionales",
 pros_desc:"Configuraciones divulgadas públicamente por jugadores profesionales de CS2 y Valorant. Toca \"Usar y convertir\" para cargar el DPI y la sensibilidad del jugador en el convertidor. Los jugadores cambian de configuración de vez en cuando — verifica la fuente antes de competir.",
@@ -1282,7 +1313,7 @@ rev_result_k:"Sensibilité dans ce jeu",
 rev_cm_now:"Votre tour complet actuel dans ce jeu",
 rev_use:"Envoyer au convertisseur",
 all_h:"Votre sensibilité dans tous les jeux",
-all_desc:"Convertie depuis {game} ({sens}) à {dpi} DPI — le même tour complet de {cm} cm dans les 75 jeux.",
+all_desc:"Convertie depuis {game} ({sens}) à {dpi} DPI — le même tour complet de {cm} cm dans les 96 jeux.",
 all_copy_aria:"Copier la sensibilité de {game}",
 pros_h:"Sensibilités de joueurs professionnels",
 pros_desc:"Réglages publiés par des joueurs professionnels de CS2 et Valorant. Touchez « Utiliser et convertir » pour charger le DPI et la sensibilité du joueur dans le convertisseur. Les joueurs changent de configuration de temps en temps — vérifiez la source avant de jouer en compétition.",
@@ -1396,7 +1427,7 @@ rev_result_k:"Sensitivität in diesem Spiel",
 rev_cm_now:"Deine aktuelle volle Drehung in diesem Spiel",
 rev_use:"An den Umrechner senden",
 all_h:"Deine Sensitivität in allen Spielen",
-all_desc:"Umgewandelt von {game} ({sens}) bei {dpi} DPI — dieselbe volle Drehung von {cm} cm in allen 75 Spielen.",
+all_desc:"Umgewandelt von {game} ({sens}) bei {dpi} DPI — dieselbe volle Drehung von {cm} cm in allen 96 Spielen.",
 all_copy_aria:"Sensitivität für {game} kopieren",
 pros_h:"Sensitivitäten von Profispielern",
 pros_desc:"Öffentlich geteilte Einstellungen von Profispielern aus CS2 und Valorant. Tippe auf \"Nutzen & umrechnen\", um DPI und Sensitivität des Spielers in den Umrechner zu laden. Spieler ändern ihre Setups von Zeit zu Zeit — prüfe die Quelle vor Wettkämpfen.",
@@ -1510,7 +1541,7 @@ rev_result_k:"Sensibilità in questo gioco",
 rev_cm_now:"Il tuo giro completo attuale in questo gioco",
 rev_use:"Invia al convertitore",
 all_h:"La tua sensibilità in tutti i giochi",
-all_desc:"Convertita da {game} ({sens}) a {dpi} DPI — lo stesso giro completo di {cm} cm in tutti i 75 giochi.",
+all_desc:"Convertita da {game} ({sens}) a {dpi} DPI — lo stesso giro completo di {cm} cm in tutti i 96 giochi.",
 all_copy_aria:"Copia la sensibilità di {game}",
 pros_h:"Sensibilità dei giocatori professionisti",
 pros_desc:"Impostazioni divulgate pubblicamente da giocatori professionisti di CS2 e Valorant. Tocca \"Usa e converti\" per caricare DPI e sensibilità del giocatore nel convertitore. I giocatori cambiano configurazione di tanto in tanto — verifica la fonte prima di competere.",
@@ -1624,7 +1655,7 @@ rev_result_k:"このゲームでの感度",
 rev_cm_now:"このゲームでの現在の一周",
 rev_use:"変換ツールに送る",
 all_h:"全ゲームでのあなたの感度",
-all_desc:"{game}（{sens}）から {dpi} DPI で変換 — 全75ゲームで同じ {cm} cm の一周です。",
+all_desc:"{game}（{sens}）から {dpi} DPI で変換 — 全96ゲームで同じ {cm} cm の一周です。",
 all_copy_aria:"{game} の感度をコピー",
 pros_h:"プロ選手の感度",
 pros_desc:"CS2とValorantのプロ選手が公表している設定です。「使う＆変換」をタップすると、その選手のDPIと感度が変換ツールに読み込まれます。選手は時々設定を変えます — 大会前に出典を確認してください。",
@@ -1738,7 +1769,7 @@ rev_result_k:"이 게임에서의 감도",
 rev_cm_now:"이 게임에서의 현재 한 바퀴",
 rev_use:"변환기로 보내기",
 all_h:"모든 게임에서의 내 감도",
-all_desc:"{game}({sens})에서 {dpi} DPI로 변환 — 75개 게임 모두에서 같은 {cm} cm 한 바퀴입니다.",
+all_desc:"{game}({sens})에서 {dpi} DPI로 변환 — 96개 게임 모두에서 같은 {cm} cm 한 바퀴입니다.",
 all_copy_aria:"{game} 감도 복사",
 pros_h:"프로 선수 감도",
 pros_desc:"CS2와 Valorant 프로 선수들이 공개한 설정입니다. \"사용하고 변환\"을 누르면 그 선수의 DPI와 감도가 변환기에 불러와집니다. 선수들은 때때로 설정을 바꾸니 — 경기 전에 출처를 확인하세요.",
@@ -1852,7 +1883,7 @@ rev_result_k:"该游戏中的灵敏度",
 rev_cm_now:"你目前在该游戏中的一圈",
 rev_use:"发送到转换器",
 all_h:"你在所有游戏中的灵敏度",
-all_desc:"从 {game}（{sens}）在 {dpi} DPI 下转换 — 75 个游戏都是相同的 {cm} cm 一圈。",
+all_desc:"从 {game}（{sens}）在 {dpi} DPI 下转换 — 96 个游戏都是相同的 {cm} cm 一圈。",
 all_copy_aria:"复制 {game} 的灵敏度",
 pros_h:"职业选手灵敏度",
 pros_desc:"CS2 和 Valorant 职业选手公开发布的设置。点按“使用并转换”可将该选手的 DPI 和灵敏度载入转换器。选手会不时更换配置 — 比赛前请核对来源。",
@@ -1966,7 +1997,7 @@ rev_result_k:"Чувствительность в этой игре",
 rev_cm_now:"Твой текущий полный оборот в этой игре",
 rev_use:"Отправить в конвертер",
 all_h:"Твоя чувствительность во всех играх",
-all_desc:"Сконвертировано из {game} ({sens}) при {dpi} DPI — тот же полный оборот {cm} см во всех 75 играх.",
+all_desc:"Сконвертировано из {game} ({sens}) при {dpi} DPI — тот же полный оборот {cm} см во всех 96 играх.",
 all_copy_aria:"Скопировать чувствительность для {game}",
 pros_h:"Чувствительность профессиональных игроков",
 pros_desc:"Настройки, публично опубликованные профессиональными игроками CS2 и Valorant. Нажми «Использовать и конвертировать», чтобы загрузить DPI и чувствительность игрока в конвертер. Игроки время от времени меняют настройки — проверяй источник перед соревнованиями.",
@@ -2080,7 +2111,7 @@ rev_result_k:"الحساسية في هذه اللعبة",
 rev_cm_now:"لفتك الكاملة الحالية في هذه اللعبة",
 rev_use:"إرسال إلى المحوّل",
 all_h:"حساسيتك في كل الألعاب",
-all_desc:"محوّلة من {game} ({sens}) عند {dpi} DPI — اللفة الكاملة نفسها البالغة {cm} سم في الألعاب الـ75 كلها.",
+all_desc:"محوّلة من {game} ({sens}) عند {dpi} DPI — اللفة الكاملة نفسها البالغة {cm} سم في الألعاب الـ96 كلها.",
 all_copy_aria:"نسخ حساسية {game}",
 pros_h:"حساسيات اللاعبين المحترفين",
 pros_desc:"إعدادات نشرها علنًا لاعبون محترفون في CS2 وValorant. اضغط «استخدم وحوّل» لتحميل DPI وحساسية اللاعب في المحوّل. يغيّر اللاعبون إعداداتهم من وقت لآخر — تحقق من المصدر قبل المنافسة.",
@@ -2194,7 +2225,7 @@ rev_result_k:"इस खेल में संवेदनशीलता",
 rev_cm_now:"इस खेल में आपका वर्तमान पूर्ण मोड़",
 rev_use:"कनवर्टर को भेजें",
 all_h:"हर खेल में आपकी संवेदनशीलता",
-all_desc:"{game} ({sens}) से {dpi} DPI पर रूपांतरित — सभी 75 खेलों में वही {cm} cm पूर्ण मोड़।",
+all_desc:"{game} ({sens}) से {dpi} DPI पर रूपांतरित — सभी 96 खेलों में वही {cm} cm पूर्ण मोड़।",
 all_copy_aria:"{game} की संवेदनशीलता कॉपी करें",
 pros_h:"पेशेवर खिलाड़ियों की संवेदनशीलताएँ",
 pros_desc:"CS2 और Valorant के पेशेवर खिलाड़ियों द्वारा सार्वजनिक रूप से साझा की गई सेटिंग्स। खिलाड़ी के DPI और संवेदनशीलता को कनवर्टर में लोड करने के लिए \"उपयोग करें और बदलें\" पर टैप करें। खिलाड़ी समय-समय पर सेटअप बदलते हैं — प्रतिस्पर्धा से पहले स्रोत जाँचें।",
@@ -2308,7 +2339,7 @@ rev_result_k:"Bu oyundaki hassasiyet",
 rev_cm_now:"Bu oyundaki mevcut tam dönüşün",
 rev_use:"Dönüştürücüye gönder",
 all_h:"Tüm oyunlardaki hassasiyetin",
-all_desc:"{game} ({sens}) değerinden {dpi} DPI'da dönüştürüldü — 75 oyunun tamamında aynı {cm} cm tam dönüş.",
+all_desc:"{game} ({sens}) değerinden {dpi} DPI'da dönüştürüldü — 96 oyunun tamamında aynı {cm} cm tam dönüş.",
 all_copy_aria:"{game} hassasiyetini kopyala",
 pros_h:"Profesyonel oyuncu hassasiyetleri",
 pros_desc:"CS2 ve Valorant profesyonel oyuncularının herkese açık paylaştığı ayarlar. Oyuncunun DPI ve hassasiyetini dönüştürücüye yüklemek için \"Kullan ve dönüştür\"e dokun. Oyuncular zaman zaman ayarlarını değiştirir — yarışmadan önce kaynağı kontrol et.",
@@ -2422,7 +2453,7 @@ rev_result_k:"Czułość w tej grze",
 rev_cm_now:"Twój obecny pełny obrót w tej grze",
 rev_use:"Wyślij do konwertera",
 all_h:"Twoja czułość we wszystkich grach",
-all_desc:"Przeliczona z {game} ({sens}) przy {dpi} DPI — ten sam pełny obrót {cm} cm we wszystkich 75 grach.",
+all_desc:"Przeliczona z {game} ({sens}) przy {dpi} DPI — ten sam pełny obrót {cm} cm we wszystkich 96 grach.",
 all_copy_aria:"Kopiuj czułość dla {game}",
 pros_h:"Czułości profesjonalnych graczy",
 pros_desc:"Ustawienia publicznie udostępnione przez profesjonalnych graczy CS2 i Valorant. Dotknij „Użyj i konwertuj”, aby wczytać DPI i czułość gracza do konwertera. Gracze od czasu do czasu zmieniają ustawienia — sprawdź źródło przed zawodami.",
@@ -2605,7 +2636,7 @@ var SEAL_ICON = {
 };
 
 /* ================= Render ================= */
-/* Os seletores SEMPRE listam os 75 jogos: nem a busca nem a aba de
+/* Os seletores SEMPRE listam os 96 jogos: nem a busca nem a aba de
    categoria podem esvaziar ou reduzir as opções. A busca apenas salta
    para o primeiro jogo correspondente; as abas filtram só o catálogo. */
 function fillSelect(sel, selectedId){
@@ -2720,9 +2751,13 @@ function renderCatalog(){
       + '<span class="cchev" aria-hidden="true">' + (isOpen ? "−" : "+") + "</span></button>"
       + '<div class="cat-acc-body"' + (isOpen ? "" : " hidden") + '><div class="game-list">';
     list.forEach(function(g){
+      var noteHtml = "";
+      if(g.noteType === "mmorpg") noteHtml = '<span class="gnote mmorpg">' + escapeHtml(t("mmorpg_note")) + "</span>";
+      else if(g.noteType === "moba") noteHtml = '<span class="gnote moba">' + escapeHtml(t("moba_note")) + "</span>";
       html += '<button type="button" class="gitem" data-game="' + g.id + '">'
         + '<span class="gn">' + g.name + '<span class="tag">' + perspLabel(g.persp) + "</span></span>"
         + '<span class="gm">yaw ' + (g.est ? "≈ " : "") + String(g.yaw).replace(".", decSep()) + " · " + g.dec + " " + t(g.dec === 1 ? "dec_one" : "dec_many") + (g.fov ? " · " + t("meta_fov") : "") + "</span>"
+        + noteHtml
         + '<span class="ga">' + t("gitem_action") + "</span>"
         + "</button>";
     });
@@ -3093,7 +3128,10 @@ function renderAllGames(){
       html += '<div class="cat-group"><h4>' + catLabel(g.cat) + "</h4>";
     }
     var v = parseFloat(sensForCm(r.dpi, r.cm, g.yaw).toFixed(g.dec));
-    html += '<div class="arow"><span class="an">' + escapeHtml(g.name) + '<span class="tag">' + perspLabel(g.persp) + '</span></span>'
+    var aNote = "";
+    if(g.noteType === "mmorpg") aNote = '<span class="anote mmorpg">' + escapeHtml(t("mmorpg_note")) + "</span>";
+    else if(g.noteType === "moba") aNote = '<span class="anote moba">' + escapeHtml(t("moba_note")) + "</span>";
+    html += '<div class="arow"><span class="an">' + escapeHtml(g.name) + '<span class="tag">' + perspLabel(g.persp) + '</span>' + aNote + '</span>'
       + '<span class="av">' + fmt(v, g.dec) + "</span>"
       + '<button type="button" class="btn" data-copy-game="' + g.id + '" aria-label="' + escapeAttr(tpl(t("all_copy_aria"), { game:g.name })) + '">' + escapeHtml(t("copy_btn")) + "</button></div>";
     if(idx === GAME_LIST.length - 1) html += "</div>";
