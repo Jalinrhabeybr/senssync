@@ -1,3 +1,5 @@
+![SensSync — Sua mira, igual em todos os jogos](senssync-banner.svg)
+
 # 🎯 SensSync
 
 ## ⬇️ Baixar o aplicativo
