@@ -14,12 +14,6 @@ Depois é só descompactar e abrir o arquivo `index.html` no navegador.
 
 ### Calculadora de Sensibilidade Unificada para Jogos Competitivos
 
-## ⬇️ Baixar o aplicativo
-
-Clique aqui para baixar: https://github.com/Jalinrhabeybr/senssync/archive/refs/heads/main.zip
-
-Depois é só descompactar e abrir o arquivo `index.html` no navegador.
-
 > **Sua mira, igual em todos os jogos.**
 > Digite a sensibilidade que você já usa, escolha o outro jogo e copie o resultado. Pronto.
 
