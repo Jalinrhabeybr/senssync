@@ -19,6 +19,7 @@
   <text x="80" y="320" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#ffffff">em todos os jogos.</text>
   <text x="80" y="390" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#c8d0dc">Converta a sensibilidade do mouse entre 75 jogos,</text>
   <text x="80" y="430" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#c8d0dc">FPS e terceira pessoa, sem perder a mira.</text>
+  <text x="80" y="468" font-family="Arial, Helvetica, sans-serif" font-size="24" font-style="italic" fill="#00b3ff">Your aim, the same in every game. — Convert your mouse sensitivity across 75 games.</text>
   <g font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold">
     <rect x="80" y="480" width="220" height="56" rx="28" fill="#00e5a0"/>
     <text x="190" y="517" text-anchor="middle" fill="#0f1115">75 JOGOS</text>
