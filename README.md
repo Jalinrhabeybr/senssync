@@ -19,7 +19,7 @@ Depois é só descompactar e abrir o arquivo `index.html` no navegador.
 > **Sua mira, igual em todos os jogos.**
 > Digite a sensibilidade que você já usa, escolha o outro jogo e copie o resultado. Pronto.
 
-O **SensSync** converte a sensibilidade do mouse entre jogos mantendo a mesma distância física de giro — a famosa **distância para uma volta completa (cm/360°)**. Assim, a sua mira continua a mesma, seja no CS2, no Valorant, no Deadlock, no ROB RUN ou em qualquer um dos **96 jogos** do catálogo.
+O **SensSync** converte a sensibilidade do mouse entre jogos mantendo a mesma distância física de giro — a famosa **distância para uma volta completa (cm/360°)**. Assim, a sua mira continua a mesma, seja no CS2, no Valorant, no Deadlock, no ROB RUN ou em qualquer um dos **102 jogos** do catálogo.
 
 **100% gratuito. 100% offline. 100% externo e seguro.**
 
@@ -32,7 +32,7 @@ O **SensSync** converte a sensibilidade do mouse entre jogos mantendo a mesma di
 - 🔄 **Conversão em 3 passos** — jogo que você já joga → jogo que você quer jogar → copie o resultado
 - 👑 **Aba Pro Players** — **221 jogadores profissionais de 18 jogos**, com as sensibilidades deles dentro do app. Escolha um pró que você goste, clique em **Usar e converter** e use a sens dele como ponto de partida
 - 🌍 **14 idiomas** — português, inglês, espanhol, francês, alemão, italiano, japonês, coreano, chinês, russo, árabe, hindi, turco e polonês, com detecção automática pelo idioma do navegador
-- 📋 **Todos os Jogos** — a sua sens convertida para os 96 jogos de uma só vez
+- 📋 **Todos os Jogos** — a sua sens convertida para os 102 jogos de uma só vez
 - 🔁 **Modo Reverso** — digite a distância de volta completa que você quer e receba a sensibilidade
 - 🔍 **Mira / Zoom** — conversão de sensibilidade de mira (ADS/zoom)
 - 🖱️ **Mousepad** — avisa se a volta completa cabe no seu mousepad
@@ -59,9 +59,9 @@ Seguro para **VAC, Vanguard, EAC, BattlEye e Ricochet**.
 > **CS2, sens 1,00, DPI 800** → **Valorant 0,314**
 > Distância para volta completa: **52,0 cm** nos dois jogos. Mesma mira. 🎯
 
-### 🎮 Jogos incluídos — 96 jogos
+### 🎮 Jogos incluídos — 102 jogos
 
-CS2, Valorant, Rainbow Six Siege, Apex Legends, Overwatch 2, Fortnite, Deadlock, Marvel Rivals, ROB RUN, Warzone, Black Ops 6, Rust, The Finals, Destiny 2, Halo Infinite, Quake Champions, Team Fortress 2, PUBG, Escape from Tarkov, GTA V / FiveM, Rocket League e muitos outros — FPS tático, hero shooters, Battle Royale, extração, terceira pessoa, arena e aim trainers.
+CS2, Valorant, Rainbow Six Siege, Apex Legends, Overwatch 2, Fortnite, Deadlock, Marvel Rivals, ROB RUN, Warzone, Black Ops 6, Black Ops 7, Modern Warfare 4, Battlefield 6, ARC Raiders, Marathon, DOOM: The Dark Ages, Rust, The Finals, Destiny 2, Halo Infinite, Quake Champions, Team Fortress 2, PUBG, Escape from Tarkov, GTA V / FiveM, Rocket League e muitos outros — FPS tático, hero shooters, Battle Royale, extração, terceira pessoa, arena e aim trainers.
 
 ### 👑 Pro Players — 221 profissionais
 
@@ -100,7 +100,7 @@ python3 -m http.server
 > **Your aim, the same in every game.**
 > Type the sensitivity you already use, pick the other game, and copy the result. Done.
 
-**SensSync** converts your mouse sensitivity between games while keeping the same physical turn distance — the well-known **distance for a full turn (cm/360°)**. That way, your aim stays the same, whether in CS2, Valorant, Deadlock, ROB RUN, or any of the **96 games** in the catalog.
+**SensSync** converts your mouse sensitivity between games while keeping the same physical turn distance — the well-known **distance for a full turn (cm/360°)**. That way, your aim stays the same, whether in CS2, Valorant, Deadlock, ROB RUN, or any of the **102 games** in the catalog.
 
 **100% free. 100% offline. 100% external and safe.**
 
@@ -113,7 +113,7 @@ python3 -m http.server
 - 🔄 **3-step conversion** — game you already play → game you want to play → copy the result
 - 👑 **Pro Players tab** — **221 professional players from 18 games**, with their sensitivities inside the app. Pick a pro you like, click **Use and convert**, and use their sens as your starting point
 - 🌍 **14 languages** — Portuguese, English, Spanish, French, German, Italian, Japanese, Korean, Chinese, Russian, Arabic, Hindi, Turkish and Polish, with automatic detection from your browser language
-- 📋 **All Games** — your sens converted to all 96 games at once
+- 📋 **All Games** — your sens converted to all 102 games at once
 - 🔁 **Reverse Mode** — type the full-turn distance you want and get the sensitivity
 - 🔍 **Scope / Zoom** — ADS/zoom sensitivity conversion
 - 🖱️ **Mousepad** — tells you if a full turn fits your mousepad
@@ -140,9 +140,9 @@ Just 3 steps:
 > **CS2, sens 1.00, DPI 800** → **Valorant 0.314**
 > Full-turn distance: **52.0 cm** in both games. Same aim. 🎯
 
-### 🎮 Games included — 96 games
+### 🎮 Games included — 102 games
 
-CS2, Valorant, Rainbow Six Siege, Apex Legends, Overwatch 2, Fortnite, Deadlock, Marvel Rivals, ROB RUN, Warzone, Black Ops 6, Rust, The Finals, Destiny 2, Halo Infinite, Quake Champions, Team Fortress 2, PUBG, Escape from Tarkov, GTA V / FiveM, Rocket League and many more — tactical FPS, hero shooters, Battle Royale, extraction, third-person, arena and aim trainers.
+CS2, Valorant, Rainbow Six Siege, Apex Legends, Overwatch 2, Fortnite, Deadlock, Marvel Rivals, ROB RUN, Warzone, Black Ops 6, Black Ops 7, Modern Warfare 4, Battlefield 6, ARC Raiders, Marathon, DOOM: The Dark Ages, Rust, The Finals, Destiny 2, Halo Infinite, Quake Champions, Team Fortress 2, PUBG, Escape from Tarkov, GTA V / FiveM, Rocket League and many more — tactical FPS, hero shooters, Battle Royale, extraction, third-person, arena and aim trainers.
 
 ### 👑 Pro Players — 221 professionals
 
